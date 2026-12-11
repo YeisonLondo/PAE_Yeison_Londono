@@ -1,0 +1,150 @@
+REVISIÓN DE CALIDAD DE LOS DATASETS
+PAE - Manizales
+============================================================
+
+Este archivo es únicamente de revisión.
+No se modifican los datasets.
+
+============================================================
+DATASET: Humedad_del_Aire_20260921.csv
+============================================================
+Filas: 1.457.520
+Columnas: 12
+Nombres de columnas: CodigoEstacion, CodigoSensor, FechaObservacion, ValorObservado, NombreEstacion, Departamento, Municipio, ZonaHidrografica, Latitud, Longitud, DescripcionSensor, UnidadMedida
+
+--- DUPLICADOS EXACTOS ---
+Registros duplicados exactos: 34224
+Grupos de registros repetidos: 19132
+Máximo de repeticiones de un mismo registro: 19
+
+Ejemplos (los 3 grupos más repetidos):
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=27 | FechaObservacion=2026 Jul 24 03:00:00 AM | ValorObservado=93 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5,017777778 | Longitud=-75,356583333 | DescripcionSensor=HUMEDAD DEL SUELO A 1 m Ó MAS | UnidadMedida=%
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=27 | FechaObservacion=2026 Jul 24 03:00:00 PM | ValorObservado=68 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5,017777778 | Longitud=-75,356583333 | DescripcionSensor=HUMEDAD DEL SUELO A 1 m Ó MAS | UnidadMedida=%
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=27 | FechaObservacion=2026 Jul 24 01:00:00 AM | ValorObservado=92 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5,017777778 | Longitud=-75,356583333 | DescripcionSensor=HUMEDAD DEL SUELO A 1 m Ó MAS | UnidadMedida=%
+
+Estaciones con más registros en duplicados (top 10):
+  - ALMACAFE LETRAS  - AUT: 14406
+  - CENICAFE  - AUT: 13341
+  - PLANALTO  - AUT: 11592
+  - AEROPUERTO LA NUBIA: 6180
+  - TESORITO FINCA: 4912
+  - TESORITO FINCA  - AUT: 1290
+  - LA ESPERANZA ANDALUCIA - AUT: 1179
+  - LA ESPERANZA ANDALUCIA: 456
+
+Rango de fechas de los duplicados: 2019-08-28 00:00:00 -> 2026-07-24 23:00:00
+
+--- VALORES FALTANTES POR COLUMNA ---
+Total de valores faltantes: 0
+No hay valores faltantes.
+
+--- POSIBLES CLAVES REPETIDAS ---
+CodigoEstacion, CodigoSensor, FechaObservacion -> 34224 registros repetidos
+NombreEstacion, FechaObservacion -> 35130 registros repetidos
+
+--- INFORMACIÓN ADICIONAL ---
+NombreEstacion: 15 valores diferentes
+Municipio: 2 valores diferentes
+UnidadMedida: 1 valores diferentes
+ValorObservado -> mín: 0.0 | máx: 100.0 | promedio: 80.28 | no numéricos: 1123251
+
+--- FECHAS ---
+Fechas no reconocidas: 0
+Fecha mínima: 2001-09-29 03:44:00
+Fecha máxima: 2026-09-20 23:58:00
+
+============================================================
+DATASET: Temperatura_Ambiente_del_Aire_20261013.csv
+============================================================
+Filas: 1.757.673
+Columnas: 12
+Nombres de columnas: CodigoEstacion, CodigoSensor, FechaObservacion, ValorObservado, NombreEstacion, Departamento, Municipio, ZonaHidrografica, Latitud, Longitud, DescripcionSensor, UnidadMedida
+
+--- DUPLICADOS EXACTOS ---
+Registros duplicados exactos: 34935
+Grupos de registros repetidos: 19489
+Máximo de repeticiones de un mismo registro: 19
+
+Ejemplos (los 3 grupos más repetidos):
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=68 | FechaObservacion=2026 Jul 24 05:00:00 AM | ValorObservado=8.8 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5.017777778 | Longitud=-75.356583333 | DescripcionSensor=TEMPERATURA DEL AIRE A 2 m | UnidadMedida=°C
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=68 | FechaObservacion=2026 Jul 24 02:00:00 AM | ValorObservado=9.6 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5.017777778 | Longitud=-75.356583333 | DescripcionSensor=TEMPERATURA DEL AIRE A 2 m | UnidadMedida=°C
+  x19 -> CodigoEstacion=2615500122 | CodigoSensor=68 | FechaObservacion=2026 Jul 24 01:00:00 PM | ValorObservado=10.9 | NombreEstacion=LA ESPERANZA ANDALUCIA | Departamento=CALDAS | Municipio=MANIZALES | ZonaHidrografica=CAUCA | Latitud=5.017777778 | Longitud=-75.356583333 | DescripcionSensor=TEMPERATURA DEL AIRE A 2 m | UnidadMedida=°C
+
+Estaciones con más registros en duplicados (top 10):
+  - ALMACAFE LETRAS  - AUT: 14853
+  - CENICAFE  - AUT: 13860
+  - PLANALTO  - AUT: 11688
+  - AEROPUERTO LA NUBIA: 6186
+  - TESORITO FINCA: 4912
+  - TESORITO FINCA  - AUT: 1290
+  - LA ESPERANZA ANDALUCIA - AUT: 1179
+  - LA ESPERANZA ANDALUCIA: 456
+
+Rango de fechas de los duplicados: 2019-08-28 00:00:00 -> 2026-07-24 23:00:00
+
+--- VALORES FALTANTES POR COLUMNA ---
+Total de valores faltantes: 0
+No hay valores faltantes.
+
+--- POSIBLES CLAVES REPETIDAS ---
+CodigoEstacion, CodigoSensor, FechaObservacion -> 34935 registros repetidos
+NombreEstacion, FechaObservacion -> 36369 registros repetidos
+
+--- INFORMACIÓN ADICIONAL ---
+NombreEstacion: 15 valores diferentes
+Municipio: 2 valores diferentes
+UnidadMedida: 1 valores diferentes
+ValorObservado -> mín: 0.0 | máx: 47.8 | promedio: 17.08 | no numéricos: 0
+
+--- FECHAS ---
+Fechas no reconocidas: 0
+Fecha mínima: 2005-05-25 18:00:00
+Fecha máxima: 2026-10-12 23:58:00
+
+============================================================
+DATASET: Datos_Salud_Manizales.xlsx
+============================================================
+Filas: 63.632
+Columnas: 11
+Nombres de columnas: Municipio, Anno, Semestre, Mes, Fecha, Diagnósticos, FEMENINO, MASCULINO, NO DEFINIDO, NR - NO REPORTADO, Total general
+
+Duplicados exactos: 0
+
+--- VALORES FALTANTES POR COLUMNA ---
+Total de valores faltantes: 89
+  - Municipio: 1 (0.00%)
+  - Anno: 1 (0.00%)
+  - Semestre: 2 (0.00%)
+  - Mes: 2 (0.00%)
+  - Fecha: 81 (0.13%)
+  - Diagnósticos: 1 (0.00%)
+  - Total general: 1 (0.00%)
+
+--- FILAS CON VALORES FALTANTES ---
+Filas con al menos un faltante: 81
+  Fila 63553 (Excel): vacío en Fecha
+  Fila 63554 (Excel): vacío en Fecha
+  Fila 63555 (Excel): vacío en Fecha
+  Fila 63556 (Excel): vacío en Fecha
+  Fila 63557 (Excel): vacío en Fecha
+  Fila 63558 (Excel): vacío en Fecha
+  Fila 63559 (Excel): vacío en Fecha
+  Fila 63560 (Excel): vacío en Fecha
+  Fila 63561 (Excel): vacío en Fecha
+  Fila 63562 (Excel): vacío en Fecha
+  Fila 63563 (Excel): vacío en Fecha
+  Fila 63564 (Excel): vacío en Fecha
+  Fila 63565 (Excel): vacío en Fecha
+  Fila 63566 (Excel): vacío en Fecha
+  Fila 63567 (Excel): vacío en Fecha
+  ... y 66 filas más.
+
+--- REVISIÓN DE TOTALES ---
+Filas donde la suma de las categorías de sexo NO coincide con Total general: 1
+  Fila 63633: suma sexo = 0, Total general = nan
+
+--- REVISIÓN DE FECHAS ---
+Fechas reconocidas: 63550
+Fechas vacías/no reconocidas: 82
+Fecha mínima: 2020-01-01 00:00:00
+Fecha máxima: 2025-01-31 00:00:00
